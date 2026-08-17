@@ -1,8 +1,8 @@
-# Codex Engineering Systems
+# Verity Engineering Systems
 
 **Engineering standards as structured, computable and assured digital information.**
 
-Codex Engineering Systems explores how traditional document-based engineering standards can be transformed into structured, machine-readable and computationally accessible engineering information.
+Verity Engineering Systems explores how traditional document-based engineering standards can be transformed into structured, machine-readable and computationally accessible engineering information.
 
 The objective is not simply to digitise documents, but to develop methods for representing the **engineering knowledge contained within standards** as governed digital information that can be validated, queried, calculated and consumed directly by people and software systems.
 
@@ -10,7 +10,7 @@ The objective is not simply to digitise documents, but to develop methods for re
 
 Traditional engineering standards are primarily designed for human interpretation. Their requirements, rules, tables, formulae, definitions and relationships are embedded within documents and must be interpreted before they can be implemented in engineering systems.
 
-Codex Engineering Systems is investigating a different model in which standards can provide both:
+Verity Engineering Systems is investigating a different model in which standards can provide both:
 
 * **human-readable authoritative content**, and
 * **machine-readable authoritative engineering information**.
@@ -47,7 +47,7 @@ This enables engineering applications to consume authoritative standards informa
 
 Machine-readable standards require a different approach to assurance.
 
-Codex Engineering Systems is developing methods for establishing confidence in digital standards through layered engineering validation, including:
+Verity Engineering Systems is developing methods for establishing confidence in digital standards through layered engineering validation, including:
 
 * structural and schema validation;
 * referential integrity;
@@ -91,7 +91,7 @@ The work is also exploring the relationship between computational engineering mo
 
 ## Principles
 
-Codex Engineering Systems is guided by several core principles:
+Verity Engineering Systems is guided by several core principles:
 
 **Authoritative**
 Digital information must remain traceable to its authoritative engineering source.
@@ -111,9 +111,9 @@ The engineering model should remain distinct from the applications, interfaces a
 **Sustainable**
 Digital standards must support controlled change, validation, versioning and long-term custodianship.
 
-## About Codex Engineering Systems
+## About Verity Engineering Systems
 
-Codex Engineering Systems is an independent standards-digitisation and digital-engineering initiative exploring how authoritative engineering knowledge can evolve from traditional documents into structured, assured and interoperable digital services.
+Verity Engineering Systems is an independent standards-digitisation and digital-engineering initiative exploring how authoritative engineering knowledge can evolve from traditional documents into structured, assured and interoperable digital services.
 
 Work published through this account is intended to demonstrate technical approaches, architectures and methodologies for digital standards engineering.
 
